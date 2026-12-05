@@ -14,7 +14,7 @@ paper.pdf: FAIL (PDF 1.4, 12 pages)
   ok    no Type 3 fonts
         every embedded font is a subset
         colour: RGB; pictures rgb 3; drawing rgb 41
-  FAIL  pages not US Letter: A4 (pages 1-12)
+  FAIL  pages not US Letter: A4 (12 pages)
   WARN  PDF/A-1b claimed in the metadata (a claim, not a validation); it cannot hold: font-not-embedded, device-colour-without-output-intent
   ok    not encrypted
 $ echo $?
