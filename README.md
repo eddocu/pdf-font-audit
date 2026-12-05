@@ -38,9 +38,21 @@ patterns, shadings, inline pictures and annotations' appearances. It reads PDF 1
 object streams, cross-reference streams and incremental updates (the newest revision wins), and it rebuilds
 a damaged cross-reference table from the objects instead of giving up.
 
+## Install
+
+With Homebrew (macOS and Linux; it brings Node along):
+
+```sh
+brew install yeargun/tap/pdf-font-audit
+pdf-font-audit --help
+```
+
+Or without installing, with Node 22.13 or later: `npx github:eddocu/pdf-font-audit --help` (it is not on the npm
+registry yet, so `npx` runs it straight from this repository).
+
 ## Use
 
-It is not on npm yet; run it from a clone (Node 22.13 or later, no dependencies to install):
+The examples use a clone (`node bin/pdf-font-audit.js`); with Homebrew, type `pdf-font-audit` instead.
 
 ```sh
 git clone https://github.com/eddocu/pdf-font-audit && cd pdf-font-audit
