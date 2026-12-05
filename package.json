@@ -1,0 +1,16 @@
+{
+  "name": "pdf-font-audit",
+  "version": "0.1.0",
+  "description": "Check PDFs before you submit them: fonts not embedded, Type 3 fonts, RGB vs CMYK, page sizes, PDF/A claims, encryption.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "pdf-font-audit": "bin/pdf-font-audit.js" },
+  "exports": { ".": "./src/index.js", "./audit": "./src/audit.js" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "test": "node --test test/",
+    "fixtures": "node test/make-fixtures.js"
+  },
+  "keywords": ["pdf", "fonts", "preflight", "pdfa", "cmyk", "submission", "ci", "cli"]
+}

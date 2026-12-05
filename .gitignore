@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Written by `npm run fixtures`; the tests build them in memory.
+test/fixtures/
